@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AN Tyres Maidstone | Reliable MOT Testing & Tyre Services</title>
+    <link rel="icon" type="favicon"
+        href="https://i.ibb.co/23RqYPYH/antyres-white-logo-fotor-bg-remover-2025081515276.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <meta name="google-site-verification" content="YOUR_VERIFICATION_CODE" />
+    <meta name="description"
+        content="AN Tyres Maidstone - Reliable automotive services including MOT testing, tyre fitting, car servicing & repairs. Professional technicians with modern diagnostic equipment.">
+    <style>
+        /* ====================== BASE STYLES ====================== */
+        html,
+        body {
+            background-color: #FFFFFF;
+            transition: all 0.3s;
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            text-align: justify;
+            overflow-x: hidden;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        /* ====================== HEADER STYLES ====================== */
+        header {
+            background-color: #2B2B2B;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 999;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            flex: 1;
+        }
+
+        .logo img {
+            max-height: 40px;
+            margin-right: 10px;
+            width: auto;
+        }
+
+        .website-name {
+            font-size: 20px;
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav-links li {
+            margin-left: 20px;
+        }
+
+        nav a {
+            color: inherit;
+            text-decoration: none;
+            transition: color 0.3s ease;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #FFD700;
+        }
+
+        .mobile-menu-icon {
+            display: none;
+            font-size: 24px;
+            cursor: pointer;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            right: 0;
+            top: 100%;
+            background-color: #000000;
+            min-width: 160px;
+            box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+            z-index: 1;
+            border-radius: 0 0 5px 5px;
+        }
+
+        .dropdown-content a {
+            color: white;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            transition: background 0.3s;
+        }
+
+        .dropdown-content a:hover {
+            background-color: #0052A3;
+        }
+
+        /* ====================== HERO SECTION ====================== */
+        .hero {
+            margin-top: 70px;
+            position: relative;
+            background-image: url('https://lh3.googleusercontent.com/p/AF1QipNQzymBDbWBaDFLErWW3s7Nw6CfjbM9URPyUFSC=s1360-w1360-h1020-rw');
+            background-size: cover;
+            background-position: center center;
+            background-repeat: no-repeat;
+            height: 100vh;
+            min-height: 500px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.65);
+            z-index: 1;
+        }
+
+        .hero h1,
+        .hero button {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-size: clamp(28px, 6vw, 56px);
+            font-weight: 700;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .hero button {
+            background-color: #FFD700;
+            color: #000;
+            border: none;
+            padding: 12px 30px;
+            font-size: 18px;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background 0.3s, transform 0.2s;
+            font-weight: 600;
+        }
+
+        .hero button:hover {
+            background-color: #ffcc00;
+            transform: translateY(-2px);
+        }
+
+        /* ====================== CONTAINER & SECTIONS ====================== */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section h2 {
+            color: #0066CC;
+            font-size: 26px;
+        }
+
+        .section h3 {
+            color: #20374e;
+            font-size: 22px;
+            margin-top: 0;
+            margin-bottom: 10px;
+            line-height: 1.3;
+        }
+
+        /* Google Maps Styles */
+        .google-maps-container {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .google-maps {
+            flex: 1;
+            min-width: 280px;
+            height: 300px;
+        }
+
+        .google-maps iframe {
+            width: 100%;
+            height: 100%;
+            border-radius: 8px;
+        }
+
+        .line {
+            width: 100%;
+            height: 1px;
+            background-color: #ccc;
+            margin: 30px 0;
+        }
+
+        .youtube-link {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            margin-top: 30px;
+            text-align: center;
+        }
+
+        .youtube-link iframe {
+            width: 100%;
+            max-width: 800px;
+            aspect-ratio: 16/9;
+            border: none;
+            border-radius: 8px;
+        }
+
+        /* Google embeds */
+        .google-form iframe,
+        .google-slides iframe,
+        .google-calendar iframe,
+        .google-docs iframe,
+        .google-drawing iframe {
+            width: 100%;
+            max-width: 100%;
+            border-radius: 8px;
+        }
+
+        .google-slides iframe {
+            height: 400px;
+        }
+
+        .google-calendar iframe {
+            height: 400px;
+        }
+
+        .google-docs iframe {
+            height: 500px;
+        }
+
+        .google-drawing iframe {
+            height: 400px;
+        }
+
+        /* ====================== SERVICES SECTION ====================== */
+        .content-wrapper {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 0;
+        }
+
+        .content {
+            flex: 1 1 60%;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            min-width: 280px;
+        }
+
+        .content p {
+            margin-top: 0;
+            margin-bottom: 0;
+            line-height: 1.6;
+        }
+
+        .content-wrapper p {
+            margin-bottom: 0;
+            line-height: 1.6;
+        }
+
+        .image-container {
+            flex: 1 1 35%;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            min-width: 280px;
+        }
+
+        .image-container img {
+            width: 100%;
+            max-width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+            display: block;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .online-links {
+            padding: 0 20px;
+        }
+
+        /* Reviews Section */
+        .reviews-container {
+            width: 100%;
+            max-width: 100%;
+            margin: 20px auto;
+            padding: 0 10px;
+        }
+
+        .reviews-container>div {
+            width: 100% !important;
+            max-width: 100% !important;
+        }
+
+        /* Service Cards */
+        .service-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .service-card {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .service-card h4 {
+            color: #0066CC;
+            margin-top: 0;
+            font-size: 18px;
+        }
+
+        /* ====================== FOOTER ====================== */
+        footer {
+            background-color: #2B2B2B;
+            color: #fff;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        footer p {
+            word-wrap: break-word;
+            margin: 10px 0;
+        }
+
+        .socialIcons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 15px;
+            flex-wrap: wrap;
+        }
+
+        .socialIcons a {
+            text-decoration: none;
+            padding: 10px;
+            background-color: white;
+            border-radius: 50%;
+            transition: 0.3s;
+        }
+
+        .socialIcons a i {
+            font-size: 1.5em;
+            color: black;
+        }
+
+        .socialIcons a:hover {
+            background-color: #555;
+        }
+
+        /* ====================== RESPONSIVE DESIGN ====================== */
+        @media screen and (max-width: 768px) {
+            header {
+                padding: 12px 15px;
+            }
+
+            .logo img {
+                max-height: 35px;
+            }
+
+            .website-name {
+                font-size: 14px;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .mobile-menu-icon {
+                display: block;
+            }
+
+            .dropdown-content.show {
+                display: block;
+            }
+
+            .hero {
+                height: 70vh;
+                min-height: 400px;
+                margin-top: 60px;
+            }
+
+            .hero h1 {
+                font-size: clamp(24px, 8vw, 36px);
+            }
+
+            .hero button {
+                padding: 10px 25px;
+                font-size: 16px;
+            }
+
+            .container {
+                padding: 30px 15px;
+            }
+
+            .section {
+                margin-bottom: 30px;
+            }
+
+            .section h2 {
+                font-size: 22px;
+            }
+
+            .section h3 {
+                font-size: 20px;
+            }
+
+            .content-wrapper {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .content,
+            .image-container {
+                flex: 1 1 100%;
+                width: 100%;
+            }
+
+            .image-container {
+                justify-content: center;
+            }
+
+            .image-container img {
+                max-width: 100%;
+                height: auto;
+                min-height: 200px;
+            }
+
+            .google-maps-container {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .google-maps {
+                width: 100%;
+                height: 250px;
+            }
+
+            .google-slides iframe,
+            .google-calendar iframe {
+                height: 300px;
+            }
+
+            .online-links {
+                padding: 0 15px;
+                text-align: left;
+            }
+
+            .online-links p {
+                margin-left: 0 !important;
+            }
+
+            .reviews-container {
+                padding: 0 5px;
+            }
+
+            .service-cards {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media screen and (max-width: 480px) {
+            body {
+                font-size: 14px;
+            }
+
+            header {
+                padding: 10px 12px;
+            }
+
+            .logo img {
+                max-height: 30px;
+                margin-right: 8px;
+            }
+
+            .website-name {
+                font-size: 12px;
+            }
+
+            .hero {
+                height: 60vh;
+                min-height: 350px;
+                margin-top: 55px;
+            }
+
+            .hero h1 {
+                font-size: 24px;
+                margin-bottom: 15px;
+            }
+
+            .hero button {
+                padding: 8px 20px;
+                font-size: 14px;
+            }
+
+            .container {
+                padding: 20px 12px;
+            }
+
+            .section h2 {
+                font-size: 20px;
+            }
+
+            .section h3 {
+                font-size: 18px;
+            }
+
+            .content p,
+            .content-wrapper p {
+                font-size: 14px;
+                line-height: 1.5;
+            }
+
+            .image-container img {
+                height: auto;
+                min-height: 180px;
+            }
+
+            .google-maps {
+                height: 220px;
+            }
+
+            .youtube-link iframe {
+                max-width: 100%;
+            }
+
+            .google-slides iframe,
+            .google-calendar iframe,
+            .google-docs iframe {
+                height: 250px;
+            }
+
+            .socialIcons {
+                gap: 10px;
+            }
+
+            .socialIcons a {
+                padding: 8px;
+            }
+
+            .socialIcons a i {
+                font-size: 1.3em;
+            }
+
+            footer p {
+                font-size: 12px;
+                padding: 0 10px;
+            }
+        }
+
+        @media screen and (max-width: 360px) {
+            .website-name {
+                font-size: 11px;
+            }
+
+            .logo img {
+                max-height: 28px;
+            }
+
+            .hero h1 {
+                font-size: 20px;
+            }
+
+            .section h2 {
+                font-size: 18px;
+            }
+
+            .section h3 {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header id="header">
+        <div class="logo-container">
+            <div class="logo">
+                <img src="https://i.ibb.co/23RqYPYH/antyres-white-logo-fotor-bg-remover-2025081515276.png"
+                    alt="AN Tyres - MOT Test & Tyre Shop Maidstone">
+            </div>
+            <div class="website-name">AN Tyres - MOT Test & Tyre Shop Maidstone</div>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="About.html">About Us</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="mobile-menu-icon">
+                <i class="fas fa-bars"></i>
+            </div>
+            <div class="dropdown-content">
+                <a href="index.html">Home</a>
+                <a href="About.html">About Us</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>AN Tyres - MOT Test & Tyre Shop Maidstone</h1>
+        <a href="tel:+447301947878"><button>Call Now</button></a>
+    </div>
+
+    <section id="home">
+        <div class="container">
+            <div class="section">
+                <h2 style="color: #0066CC; font-size: 26px;">Professional MOT Testing & Reliable Tyre Services in Maidstone</h2>
+                <br>
+                <p>Need dependable MOT testing and tyre services in Maidstone? <a
+                        href="https://sites.google.com/view/an-tyres" style="text-decoration: none; color: #7096c5;">AN
+                        Tyres - MOT Test & Tyre Shop Maidstone</a> functions as your reliable local garage for complete
+                    automotive care. Our certified technicians employ contemporary diagnostic tools and quality
+                    components to guarantee your vehicle maintains safety standards and performs optimally.</p>
+                <p> We concentrate on DVSA-approved MOT inspections, professional tyre installations, and expert
+                    vehicle maintenance crafted to preserve your car's excellent condition. From affordable part-worn
+                    tyres to premium new tyres and comprehensive vehicle servicing, we deliver consistent results that
+                    satisfy customer expectations. Experience the AN Tyres advantage with our professional automotive
+                    solutions in Maidstone today! </p>
+                <div class="line"></div>
+            </div>
+
+            <div class="section">
+                <div class="content-wrapper">
+                    <div class="content">
+                        <h2 style="color: #0066CC; font-size: 26px;">Expert Car Servicing & Reliable Repairs in Maidstone</h2>
+                        <br>
+                        <p>AN Tyres provides comprehensive <a
+                                href="https://www.google.com/viewer/place?mid=/g/11jsnq4rzw"
+                                style="text-decoration: none; color: #7096c5;">automotive servicing and repair
+                                solutions throughout Maidstone</a> and nearby areas. Using modern diagnostic equipment
+                            and genuine parts, we maintain your vehicle according to manufacturer specifications. Our
+                            systematic approach addresses every component of your car's performance and safety systems.
+                            Depend on us for reliable automotive maintenance services across the Maidstone region.</p>
+                        We deliver both interim and complete vehicle servicing at competitive pricing.<br>
+                        <br>
+                        <b>Interim Car Servicing</b><br>
+                        <p>Regular maintenance remains crucial for vehicle longevity and road safety. Our interim
+                            service packages in Maidstone incorporate essential checks including oil and filter
+                            replacements, tyre condition assessments, and fluid level adjustments. Through comprehensive
+                            diagnostic evaluations, we detect potential issues early, ensuring your vehicle stays
+                            reliable between major service intervals.</p>
+                        <br>
+                        <b>Full Car Servicing</b><br>
+                        <p>Your vehicle deserves thorough attention to maintain its value and operational capabilities.
+                            Our complete servicing in Maidstone involves detailed inspections of braking systems,
+                            suspension components, steering mechanisms, and engine parts. Utilizing quality components
+                            and following manufacturer guidelines, we ensure your vehicle operates efficiently while
+                            upholding safety standards on Maidstone roads.</p>
+                    </div>
+                    <div class="image-container">
+                        <img src="https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwVcUJV342A-6k90FcTXFZWFkb4XKKCqvAR5GccNbVYlTnISxuPFVCkwmbWsEd24AVfDj6bSQaCvzjuKDLEG6Akrf3hAAQ3Tbm4sHOyV1dDv0flzJthUYn_RdTCawxJoVZutaFyQg=s1360-w1360-h1020-rw"
+                            alt="Car Servicing and Tyre Fitting">
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 style="color: #0066CC; font-size: 26px; text-align:center;">Our Comprehensive Service Solutions</h2><br>
+
+                <div class="service-cards">
+                    <div class="service-card">
+                        <h4>Tyres - Budget, Premium & Part-Worn</h4>
+                        <p>We stock and install tyres for all vehicle types, offering options for every budget. Choose
+                            from reliable budget tyres, premium brands, or inspected part-worn alternatives.</p>
+                    </div>
+                    <div class="service-card">
+                        <h4>Car Servicing</h4>
+                        <p>Maintain your vehicle's optimal condition through our professional maintenance programs. We
+                            offer interim, full, and major services tailored to your driving requirements.</p>
+                    </div>
+                    <div class="service-card">
+                        <h4>Car Repairs</h4>
+                        <p>From minor adjustments to major engine work, our facility handles all repair types with
+                            skilled mechanics and modern equipment.</p>
+                    </div>
+                    <div class="service-card">
+                        <h4>MOT Testing</h4>
+                        <p>As a DVSA-approved MOT testing centre, we conduct thorough inspections to ensure your vehicle
+                            meets all legal safety requirements.</p>
+                    </div>
+                    <div class="service-card">
+                        <h4>Vehicle Diagnostics</h4>
+                        <p>Using advanced scanning tools, we accurately identify issues in engine performance,
+                            electrical systems, and emission controls.</p>
+                    </div>
+                </div>
+
+                <!-- 1. Tyres - Budget, Premium & Part-Worn -->
+                <div class="section">
+                    <h3>Tyres - Budget, Premium & Part-Worn Selection</h3><br>
+                    <div class="content-wrapper">
+                        <div class="content">
+                            <p>We maintain and fit tyres for all vehicle makes and models, providing solutions for
+                                various financial needs. Select from dependable budget tyres for daily driving,
+                                high-performance premium brands for enhanced handling, or carefully inspected part-worn
+                                tyres for economical motoring. Our qualified technicians ensure proper mounting,
+                                balancing, and alignment for optimal performance and safety on Maidstone roadways.</p>
+                        </div>
+                        <div class="image-container">
+                            <img src="https://lh3.googleusercontent.com/gps-cs-s/AG0ilSwfVYrVF-zaKkF1bl9AdocCRSKpRsQXVpOGSbXzAVoge8WVc86RHsQ5khpKxgTImvRfcjsrf_EmNxvXcm0D0JROBE8jYcTu-G0iL3rqkxzsrxvPa8wqYyTVapeO2_McGtYpEoPF=s1360-w1360-h1020-rw"
+                                alt="Tyres - Budget, Premium & Part-Worn">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. Car Servicing -->
+                <div class="section">
+                    <h3>Car Servicing Excellence</h3><br>
+                    <div class="content-wrapper">
+                        <div class="content">
+                            <p>Keep your vehicle in peak operating condition through our professional maintenance
+                                services. We provide interim services for frequent drivers, comprehensive packages for
+                                thorough upkeep, and major services for complete vehicle inspections. Each maintenance
+                                procedure is performed with careful attention using quality parts and modern diagnostic
+                                equipment to ensure your car remains dependable and efficient.</p>
+                        </div>
+                        <div class="image-container">
+                            <img src="https://lh3.googleusercontent.com/gps-cs-s/AG0ilSyYJk0E0uSgJWCo8MkHc5HUB6QTMWrOdRcigL3rPohzIC7i3b2sifDe5mWTC6wTglhxN5dhAJSdYOa1mmWCn66mPmCyDvBtQHhdXq8K9uvpDN1CqlZ5H21fvVjKKI_18yLmyzsuc6NH100=s1360-w1360-h1020-rw"
+                                alt="Car Servicing">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. Car Repairs -->
+                <div class="section">
+                    <h3>Car Repairs & Maintenance</h3><br>
+                    <div class="content-wrapper">
+                        <div class="content">
+                            <p>From minor fixes to significant engine work, our garage is equipped to handle all types
+                                of automotive repairs. Our services include brake replacements, suspension and steering
+                                repairs, exhaust system work, clutch and gearbox servicing, and battery testing. With
+                                experienced mechanics and contemporary tools, you can rely on us for effective,
+                                reliable, and affordable repairs throughout Maidstone.</p>
+                        </div>
+                        <div class="image-container">
+                            <img src="https://lh3.googleusercontent.com/p/AF1QipO6zhNkGFULa2EfxfrlqLjgqr5TIGH6DhVTRnd1=s1360-w1360-h1020-rw"
+                                alt="Car Repairs">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. MOT Testing -->
+                <div class="section">
+                    <h3>MOT Testing Services</h3><br>
+                    <div class="content-wrapper">
+                        <div class="content">
+                            <p>Operating as a DVSA-approved MOT test centre, we provide comprehensive inspections to
+                                ensure your vehicle meets all legal safety and emissions standards. Our MOT service
+                                covers exhaust emissions, brake performance, suspension condition, lighting systems,
+                                tyre quality, steering mechanisms, and safety features. If your vehicle requires
+                                attention, we can perform necessary repairs on-site and conduct prompt retesting,
+                                saving you time and inconvenience.</p>
+                        </div>
+                        <div class="image-container">
+                            <img src="https://lh3.googleusercontent.com/p/AF1QipNQzymBDbWBaDFLErWW3s7Nw6CfjbM9URPyUFSC=s1360-w1360-h1020-rw"
+                                alt="MOT Testing">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5. Diagnostics -->
+                <div class="section">
+                    <h3>Vehicle Diagnostics Expertise</h3><br>
+                    <div class="content-wrapper">
+                        <div class="content">
+                            <p>Modern vehicles require precise diagnostics to identify issues accurately. At AN Tyres,
+                                we use advanced scanning equipment to pinpoint faults in engine management, electrical
+                                systems, warning lights, and emissions controls. Our diagnostic services allow us to
+                                address problems before they become major repairs, saving you time and money while
+                                ensuring your vehicle's continued reliability.</p>
+                        </div>
+                        <div class="image-container">
+                            <img src="https://lh3.googleusercontent.com/gps-cs-s/AG0ilSzxBxVLHkJWdSzrxDSSlwDKqT26g4VGgjjy0Hkx9t3oF5l99x25GU-5SKJ_PnjVJWHCNMUTQiCxb_FHnB7PdIcVQ6W0CdK99uQVOCXd4qWi4VXzIFXVNvo4QlQ9DvPqTAgIcsVRWwaiijMe=s1360-w1360-h1020-rw"
+                                alt="Vehicle Diagnostics">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h2>Contact Us Today</h2>
+                    <div class="google-form">
+                        <iframe
+                            src="https://docs.google.com/forms/d/e/1FAIpQLSf19LTjU3RymjnZKWklECNzFOkkAwNNpYpT3YDX6-CRTuOoRg/viewform?embedded=true"
+                            width="100%" height="2230" frameborder="0" marginheight="0"
+                            marginwidth="0">Loading…</iframe>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h2 style="color: #0066CC; font-size: 26px;">Looking for Reliable MOT & Tyre Services in Maidstone?
+                    </h2>
+                    <br>
+                    <div class="content-wrapper">
+                        <div class="content">
+                            <p>When searching for professional MOT testing, tyre fitting, and car repair services in
+                                Maidstone and surrounding areas, AN Tyres stands out as the dependable choice. Our team
+                                of qualified professionals is committed to delivering reliable service to vehicle
+                                owners throughout the region. We take pride in our careful approach and dedication to
+                                customer satisfaction.</p>
+                            <p>We understand your vehicle represents an important investment. With years of experience
+                                in automotive services, our team uses modern equipment to achieve consistent results.
+                                Let us keep your vehicle safe and roadworthy with our expert services. Contact us today
+                                for free advice and estimates on any of our professional automotive services. </p>
+                        </div>
+                        <div class="image-container">
+                            <img src="https://lh3.googleusercontent.com/p/AF1QipMfmuydCJk4MqZf5m7K9r-SxqtlNkzN_G4Z0sPi=s1360-w1360-h1020-rw"
+                                alt="AN Tyres Team">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Google Properties Section -->
+            <div class="line"></div>
+            <div class="section">
+                <div class="section">
+                    <div class="google-slides">
+                        <h3>Our Services Overview</h3>
+                        <iframe
+                            src="https://docs.google.com/presentation/d/e/2PACX-1vQ0Siw36XaOpHu6xhaswszpA1dndxoTAlSs9ITDWIy3SBomdIEx2HjP3_o6YZyvFFpuYk2fwhJg9E86/pubembed?start=true&loop=true&delayms=3000"
+                            frameborder="0" width="700" height="400"></iframe>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <div class="google-drawing">
+                        <h3>Service Process</h3>
+                        <iframe
+                            src="https://docs.google.com/drawings/d/1aW8FVGfrtHv3ZSPjWFyGw_JN7n64lnaqW9tvirMyCJY/edit?usp=sharing"
+                            alt="Google Drawing"></iframe>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h3>Book Your Appointment</h3>
+                    <div class="google-calendar">
+                        <iframe
+                            src="https://calendar.google.com/calendar/embed?src=antyres5%40gmail.com&ctz=Europe%2FLondon"
+                            style="border: 0" width="700" height="400" frameborder="0" scrolling="no"></iframe>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 style="color: #0066CC; font-size: 26px;">Professional Automotive Services You Can Trust</h2>
+                <div class="container">
+                    <div class="content">
+                        <p>At AN Tyres - MOT Test & Tyre Shop Maidstone, we're dedicated to providing high-quality
+                            automotive services. Our combination of expertise, quality parts, and careful attention
+                            ensures excellent results every time. We stay current with the latest techniques and
+                            technologies in the automotive industry to offer you the best solutions. </p>
+                        <p> From basic tyre replacements to complete vehicle servicing and MOT testing, we have the
+                            skills and equipment to meet all your automotive needs. Our transparent pricing and honest
+                            advice have earned us a reputation as Maidstone's most reliable MOT and tyre specialist.
+                            Experience the difference professional care makes for your vehicle. </p>
+                    </div>
+                    <br>
+                    <div class="youtube-link" style="align: center;">
+                        <!-- YouTube video placeholder - replace with actual AN Tyres video if available -->
+                        <!-- <iframe width="560" height="315"
+                            src="https://www.youtube.com/embed/VZg6gTAdV3o?si=7BnFdNoH2SlM5j_d"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> -->
+                        <div class="line"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Service Information</h2>
+                <div class="google-docs">
+                    <iframe
+                        src="https://docs.google.com/document/d/e/2PACX-1vQltAEnFpPo9_osDV4RjbSfUYzTSY5HgNx0-bbsny6jfxSoQSDyysF3jB4jAXyO0Z9G7AvQLDF-z5eG/pub?embedded=true"></iframe>
+                </div>
+            </div>
+
+            <div class="line"></div>
+
+            <div class="section">
+                <h2 style="color: #0066CC; font-size: 26px;">Why Choose AN Tyres Maidstone?</h2>
+                <div class="container">
+                    <div class="content">
+                        <p>AN Tyres has built a reputation as Maidstone's most dependable MOT and tyre service
+                            provider. Choosing the right professionals is important for maintaining your vehicle's
+                            safety and performance, and our experienced team consistently delivers excellent results
+                            without compromising quality. With AN Tyres, you can trust that your vehicle will be in
+                            optimal condition after every service.</p>
+                        <p> Our Maidstone automotive services are designed with customer satisfaction as our top
+                            priority. We use only quality parts and proven methods to ensure great results. Your
+                            satisfaction is guaranteed—if you're not completely happy with our work, we'll make it
+                            right. With AN Tyres, your vehicle is in expert, caring hands that deliver quality every
+                            time. </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <br>
+        <br>
+
+        <section id="Reviews">
+            <div class="container">
+                <div class="section">
+                    <h2 style="text-align: center; color: #0066CC; font-size: 30px;">Customer Reviews</h2>
+                    <div class="reviews-container">
+                        <!-- Elfsight Google Reviews | AN Tyres Reviews -->
+                        <script src="https://elfsightcdn.com/platform.js" async></script>
+                        <div class="elfsight-app-dcd06788-ed6f-4a65-9d40-4d3ee4d8762e" data-elfsight-app-lazy></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="Call">
+            <div class="section">
+                <h2 style="text-align: center; color: #0066CC; font-size: 30px;">Business Details</h2>
+                <ul class="online-links">
+                    <p style="margin-left: 10%; text-align: left;">
+                        <b>Name:</b> AN Tyres - MOT Test & Tyre Shop Maidstone<br>
+                        <b>Address:</b> Square Hill Rd, Maidstone ME15 7TL, United Kingdom<br>
+                        <b>Phone:</b> +447301947878<br>
+                        <b>Email:</b> info@antyres.net
+                    </p>
+                </ul>
+                <br>
+                <h2 style="text-align: center; color: #0066CC; font-size: 26px;">Find Us on Google</h2><br>
+                <div class="container">
+                    <div class="google-maps-container">
+                        <div class="google-maps">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d4992.10062039082!2d0.532903!3d51.273393!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47df3307a185174d%3A0xdc6a1936bd665c2b!2sAN%20Tyres%20-%20Mot%20Test%20%26%20Tyre%20Shop%20Maidstone%20-%20Car%20Repairs%20Service%20Maidstone!5e0!3m2!1sen!2sus!4v1761223505637!5m2!1sen!2sus"
+                                width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                        <div class="google-maps">
+                            <iframe
+                                src="https://www.google.com/maps/d/embed?mid=14LblV1lenNYZMZ3ajc2VZV7WK43fWTg&ehbc=2E312F"
+                                width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="footerContainer">
+                <div class="socialIcons">
+                    <a href="https://www.facebook.com/antyresmaidstone"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="https://uk.linkedin.com/company/an-tyres-limited"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://www.google.com/viewer/place?mid=/g/11jsnq4rzw"><i
+                            class="fa-brands fa-google"></i></a>
+                </div>
+            </div>
+            <p>Copyright &copy;2025 | AN Tyres - MOT Test & Tyre Shop Maidstone | Square Hill Rd, Maidstone ME15 7TL,
+                United Kingdom | +447301947878</p>
+        </footer>
+
+        <script>
+            document.addEventListener('DOMContentLoaded', () => {
+                const mobileMenuIcon = document.querySelector('.mobile-menu-icon');
+                const dropdownContent = document.querySelector('.dropdown-content');
+
+                mobileMenuIcon.addEventListener('click', () => {
+                    dropdownContent.classList.toggle('show');
+                });
+
+                // Close the dropdown when clicking outside
+                window.addEventListener('click', (e) => {
+                    if (!e.target.matches('.mobile-menu-icon') && !e.target.matches('.fa-bars')) {
+                        dropdownContent.classList.remove('show');
+                    }
+                });
+            });
+
+            window.addEventListener('scroll', function () {
+                var header = document.getElementById('header');
+                header.classList.toggle('scrolled', window.pageYOffset > 0);
+            });
+        </script>
+    </section>
+</body>
+
+</html>
